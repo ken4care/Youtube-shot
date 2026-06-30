@@ -1,0 +1,250 @@
+{
+  "applets": [{
+    "lastAccessTime": "2026-06-29T15:58:11.180662Z",
+    "firstAccessTime": "2026-06-29T15:43:01.151367Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "bec6c040-9637-42cb-9ff7-dfff1bde43d9"
+      }
+    },
+    "name": "Remix: Lyria Studio",
+    "description": "An elegant music generation playground app that transforms prompts into complete songs, featuring an intuitive guided mode, high-quality video exports, and karaoke-style outputs for any track.\""
+  }, {
+    "lastAccessTime": "2026-06-29T15:36:53.821685Z",
+    "firstAccessTime": "2026-05-18T03:05:25.768090Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "lyria-studio"
+      }
+    },
+    "name": "Lyria Studio",
+    "description": "An elegant music generation playground app that transforms prompts into complete songs, featuring an intuitive guided mode, high-quality video exports, and karaoke-style outputs for any track.\""
+  }, {
+    "lastAccessTime": "2026-06-29T15:31:20.707095Z",
+    "firstAccessTime": "2026-06-29T03:28:47.512996Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "09dc17d4-6cc4-49eb-a99a-dc061eb11f2b"
+      }
+    },
+    "name": "MuseQuest",
+    "description": "Vibrant, gamified music discovery dashboard. Explore your sonic DNA, unlock quests, battle AI rivals, collect digital vinyl records, and test your music instincts.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-06-27T03:19:10.344096Z",
+    "firstAccessTime": "2026-06-27T03:09:02.313221Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "37dce610-3885-48f9-a587-2a43d743261f"
+      }
+    },
+    "name": "Imperial Chronicles",
+    "description": "A cinematic historical storytelling and video production workspace for archival chronicles."
+  }, {
+    "lastAccessTime": "2026-06-25T01:19:02.170783Z",
+    "firstAccessTime": "2026-06-23T02:12:24.549593Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "08cf840e-3cb5-4676-9808-cb60cb449bf1"
+      }
+    },
+    "name": "GenFilmAI",
+    "description": "An AI-native cinematic production suite for writing, directing, and synthesizing high-fidelity films.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-06-23T11:55:20.493193Z",
+    "firstAccessTime": "2026-06-23T09:48:36.746229Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "64420690-6138-48df-b62c-ef4f2803b6b8"
+      }
+    },
+    "name": "SEO Toolkit",
+    "description": "A professional-grade SEO Content Prompt Toolkit for article planning, writing, optimization, and research, complete with direct Gemini AI generation and local workspace saving.",
+    "runtimeType": 2
+  }, {
+    "lastAccessTime": "2026-06-06T06:12:25.006892Z",
+    "firstAccessTime": "2026-05-26T14:47:47.748741Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "5070f253-5085-421e-afa9-30491255e4ce"
+      }
+    },
+    "name": "Cinephile",
+    "description": "A dark, highly polished cinematic movie discovery and recommendation platform that suggests films based on your mood, powered by Gemini AI.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-05-30T02:57:13.771150Z",
+    "firstAccessTime": "2026-05-30T02:33:03.175201Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "6c6aa01f-2971-430f-ba3d-c0ca4e3cab02"
+      }
+    },
+    "name": "Amore",
+    "description": "An elegant and intimate romantic experiences platform and date planner."
+  }, {
+    "lastAccessTime": "2026-05-30T01:14:36.857530Z",
+    "firstAccessTime": "2026-05-29T01:06:31.823595Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "21a9e08f-5190-4fe8-9de2-6e72a609548f"
+      }
+    },
+    "name": "Comprehensive Outline Planner",
+    "description": "An interactive structured outline and content writer tool that generates and expands comprehensive deep-dive outlines for any topic using the standard 5-part pillar formula.",
+    "runtimeType": 1
+  }, {
+    "lastAccessTime": "2026-05-18T03:05:54.298139Z",
+    "firstAccessTime": "2026-05-18T03:05:54.298139Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "4945f40c-0e82-4910-939d-2b68daa81685"
+      }
+    },
+    "name": "Remix: Lyria Studio",
+    "description": "An elegant music generation playground app that transforms prompts into complete songs, featuring an intuitive guided mode, high-quality video exports, and karaoke-style outputs for any track.\""
+  }, {
+    "lastAccessTime": "2026-05-18T02:28:04.045635Z",
+    "firstAccessTime": "2026-05-18T02:23:46.503081Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "ec278c63-f91c-46a1-b64a-f089ddcf3066"
+      }
+    },
+    "name": "Authority Naming Lab",
+    "description": "A systematic tool for YouTubers to generate authoritative niche names, perform the radio test, and master clickbait science."
+  }, {
+    "lastAccessTime": "2026-05-07T02:40:17.781949Z",
+    "firstAccessTime": "2026-05-07T01:35:30.414628Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "4401cfdf-5e35-434d-ad92-f03d7a8e28c5"
+      }
+    },
+    "name": "ThumbnailCraft AI",
+    "description": "Professional YouTube thumbnail generator that analyzes competitor styles and generates high-CTR results using Gemini AI."
+  }, {
+    "lastAccessTime": "2026-04-30T02:36:08.859970Z",
+    "firstAccessTime": "2026-04-30T02:26:57.349385Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "38053a5d-1e39-4a8b-9819-e1c1297bc7a3"
+      }
+    },
+    "name": "Agent Ken",
+    "description": "Your always-on AI automation and personal assistant with interactive map grounding and real-time data capabilities."
+  }, {
+    "lastAccessTime": "2026-04-26T21:44:21.348678Z",
+    "firstAccessTime": "2026-03-18T04:47:18.273107Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "5ddfabce-9ea7-4ab7-a935-08944bf075df"
+      }
+    },
+    "name": "Persona.AI",
+    "description": "A high-end AI video generation platform featuring digital twins, text-to-speech, and real-time rendering previews."
+  }, {
+    "lastAccessTime": "2026-04-26T05:15:15.344865Z",
+    "firstAccessTime": "2026-04-26T05:15:15.344865Z",
+    "source": {
+      "sourceType": "BUNDLED",
+      "bundled": {
+        "id": "shader_pilot"
+      }
+    },
+    "name": "Shader Pilot",
+    "description": "Navigate a complex 3d world with customizable interactions."
+  }, {
+    "lastAccessTime": "2026-04-26T04:44:43.325876Z",
+    "firstAccessTime": "2026-04-26T04:35:26.545410Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "6f079625-5dff-4db3-818b-522daf199852"
+      }
+    },
+    "name": "Lumina Learning",
+    "description": "A high-fidelity design system and course module interface for modern learning platforms."
+  }, {
+    "lastAccessTime": "2026-04-05T21:25:17.033591Z",
+    "firstAccessTime": "2026-04-05T09:58:24.556357Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "e47c58de-8549-46e6-9ced-1b906f8d4ace"
+      }
+    },
+    "name": "AI Storytelling Studio",
+    "description": "A complete AI video production pipeline for creating high-quality, faceless content using Gemini, Veo, and Lyria."
+  }, {
+    "lastAccessTime": "2026-03-18T05:27:54.393433Z",
+    "firstAccessTime": "2026-03-18T05:21:17.487167Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "6346973f-fb31-4124-8ca9-951b9cac2456"
+      }
+    },
+    "name": "Weekly Strategic Planner",
+    "description": "A clean, efficient weekly planner to manage high-priority tasks and strategic initiatives."
+  }, {
+    "lastAccessTime": "2026-03-09T00:54:10.968097Z",
+    "firstAccessTime": "2026-03-08T23:28:33.848307Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "dc532ca4-890e-4be8-ba7d-24cb4e0a40c3"
+      }
+    },
+    "name": "Team Connect",
+    "description": "A comprehensive remote team collaboration platform featuring real-time chat, task management, and wellness resources."
+  }, {
+    "lastAccessTime": "2026-03-08T22:41:11.567776Z",
+    "firstAccessTime": "2026-03-08T21:43:06.696056Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "d5b6b5b6-e876-4198-afb2-a9cba58b596a"
+      }
+    },
+    "name": "Safari Naija",
+    "description": "A premium African travel agency website showcasing the Spirit of Nigeria with curated tours, cultural immersion, and eco-friendly travel experiences."
+  }, {
+    "lastAccessTime": "2026-03-08T21:41:12.695187Z",
+    "firstAccessTime": "2026-02-07T10:55:38.235764Z",
+    "source": {
+      "drive": {
+        "resourceId": "1ywV55I7sX0xBy7VKxOBaOl_g4YFSXF_7",
+        "revisionId": "0B8jOgUxTNUscK3ZPZlNFTFlsK1kyd0RCUTZSZUR0L1Axd0lvPQ"
+      }
+    },
+    "name": "Safari Naija",
+    "description": "A premium African travel agency website showcasing the Spirit of Nigeria with curated tours, cultural immersion, and eco-friendly travel experiences."
+  }, {
+    "lastAccessTime": "2026-03-08T21:39:00.390886Z",
+    "firstAccessTime": "2026-03-08T21:24:40.554529Z",
+    "source": {
+      "sourceType": "SPANNER",
+      "spanner": {
+        "id": "a8215e6d-4c14-4d8e-b428-49552d0780ba"
+      }
+    },
+    "name": "GeminiTube Creative Studio",
+    "description": "A YouTube-style video platform with integrated AI creative tools for image generation, editing, and video creation using Gemini and Veo."
+  }]
+}
